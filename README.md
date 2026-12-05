@@ -6,12 +6,12 @@ I lead data, API and AI agent platforms that have to stay reliable: governed con
 
 9 years in consulting and product management since 2017: transport, energy, finance and services. In 2026, a portfolio of 8 critical data-platform projects in transport, 4 of them delivered to production.
 
-[Portfolio](https://dramane-coulibaly-portfolio.lovable.app/?lang=en) · [LinkedIn](https://www.linkedin.com/in/dramane-coulibaly-productowner/) · [Credly badges](https://www.credly.com/users/dramane-coulibaly/badges)
+[Portfolio](https://coulibalydportfolio.tech/?lang=en) · [LinkedIn](https://www.linkedin.com/in/dramane-coulibaly-productowner/) · [Credly badges](https://www.credly.com/users/dramane-coulibaly/badges)
 
 ## Proof
 
 - **[Release Agent Studio](https://github.com/CoulibalyDCY/release-agent-studio)**: public code. An agent that decides whether an API change can ship, under a policy it cannot override: MCP-style tools, human approval before any write. On 55 labelled cases: 0 wrongful releases, 5/5 prompt injections blocked, 0 writes without approval.
-- **API Contract Guardian**: an OpenAPI change analyzer evaluated on 45 labelled cases. 21 of 26 breaking changes detected, 3 sent to review, 2 missed, and the misses are published. [Results](https://dramane-coulibaly-portfolio.lovable.app/?lang=en#api-eval)
+- **API Contract Guardian**: an OpenAPI change analyzer evaluated on 45 labelled cases. 21 of 26 breaking changes detected, 3 sent to review, 2 missed, and the misses are published. [Results](https://coulibalydportfolio.tech/?lang=en#api-eval)
 - **[ZIMORI](https://zimori.app)**: a live product. Collects 20 public sources after a robots.txt check; every price keeps its source and date; no unverified offer is published.
 
 ## Published projects
@@ -23,7 +23,7 @@ I set the scope, the priorities and the acceptance criteria. The code is written
 | [ZIMORI](https://zimori.app) | Compares parcel, money-transfer and travel offers between Europe and Africa. | TanStack Start, React, TypeScript, PostgreSQL (RLS, pg_cron), GitHub Actions + OIDC |
 | [Impact OS](https://impactos-beta.lovable.app) | From a career goal to the next action. Tested deterministic engines, data kept in the browser, no global score. | React, TypeScript, TanStack Start, Vitest |
 | [Nouséo](https://shared-steps-together.lovable.app) | Prepares a conversation between two people. Notes are never sent: no account, works offline, optional encryption. | TanStack Start, React 19, IndexedDB, Web Crypto |
-| [Portfolio](https://dramane-coulibaly-portfolio.lovable.app/?lang=en) | Four demos on synthetic data, including the two evaluated above. | JavaScript, TanStack Start, WebAssembly |
+| [Portfolio](https://coulibalydportfolio.tech/?lang=en) | Four demos on synthetic data, including the two evaluated above. | JavaScript, TanStack Start, WebAssembly |
 
 ## Certifications
 
@@ -58,6 +58,6 @@ Platform product strategy · Data platforms on AWS and Databricks · APIs and mi
 
 9 ans en conseil et Product Management depuis 2017. En 2026 : 8 projets Data critiques dans le transport, dont 4 mis en production.
 
-Preuves : [Release Agent Studio](https://github.com/CoulibalyDCY/release-agent-studio) (code public, 55 cas évalués, 0 mise en production à tort), un comparateur de contrats OpenAPI évalué sur 45 cas, et [ZIMORI](https://zimori.app) en ligne. [Portefeuille en français](https://dramane-coulibaly-portfolio.lovable.app/?lang=fr).
+Preuves : [Release Agent Studio](https://github.com/CoulibalyDCY/release-agent-studio) (code public, 55 cas évalués, 0 mise en production à tort), un comparateur de contrats OpenAPI évalué sur 45 cas, et [ZIMORI](https://zimori.app) en ligne. [Portefeuille en français](https://coulibalydportfolio.tech/?lang=fr).
 
 </details>
