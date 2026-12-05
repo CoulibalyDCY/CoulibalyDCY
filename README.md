@@ -14,7 +14,7 @@ Consulting assignments; clients are not named.
 
 - **€100,000+ in savings** from data-driven service-quality and bonus-malus contract management (passenger rail, Paris region, 2020–2022).
 - **400+ stations and 100% of the regional network's lines** covered by Power BI decision support on equipment availability and service quality; **7+ line directors** trained and supported.
-- **30,000+ business data items** exposed through API products, during a move from a monolith to microservices (2023–2026).
+- **API platform across 400+ stations and 8 functional domains** (equipment availability, safety, accessibility, passenger information, air conditioning, train crowding), exposing **30,000+ business data items**; crowding and air-conditioning data opened to travellers for the **Paris 2024 Olympic Games**; a critical product held to 24/7 service continuity (2023–2026).
 - **8 critical data projects** in my portfolio, **4 released to production** since April 2026.
 
 ## Proof
@@ -65,7 +65,7 @@ Platform product strategy · Data platforms on AWS and Databricks · APIs and mi
 
 **Senior Technical Product Owner Data & API · People Manager**, Paris. Je pilote des plateformes Data, API et agents IA qui doivent rester fiables. Poste visé : **AI Platform Product Manager**.
 
-9 ans en conseil et Product Management depuis 2017. Résultats : plus de 100 000 € d'économies par le pilotage de la qualité de service, 400+ gares et 100 % des lignes du réseau régional couvertes, 30 000+ données exposées par API, 8 projets Data critiques dont 4 mis en production depuis avril 2026.
+9 ans en conseil et Product Management depuis 2017. Résultats : plus de 100 000 € d'économies par le pilotage de la qualité de service, 400+ gares et 100 % des lignes du réseau régional couvertes, une plateforme API sur 400+ gares et 8 domaines, mobilisée pour les JO de Paris 2024, 8 projets Data critiques dont 4 mis en production depuis avril 2026.
 
 Preuves : [Release Agent Studio](https://github.com/CoulibalyDCY/release-agent-studio) (code public, 55 cas évalués, 0 mise en production à tort), un comparateur de contrats OpenAPI évalué sur 45 cas, et [ZIMORI](https://zimori.app) en ligne. [Portefeuille en français](https://coulibalydportfolio.tech/?lang=fr).
 
